@@ -1,5 +1,4 @@
-# CRUD Mahasiswa
-
+Aplikasi CRUD Mahasiswa menggunakan PHP Native
 Tema:
 Data Mahasiswa
 
